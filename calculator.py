@@ -2,9 +2,9 @@ import tkinter as tk
 from tkinter import *
 field_text=""
 
-def add_to_field(sth):
+def add_to_field(entry):
     global field_text
-    field_text=field_text+str(sth)
+    field_text=field_text+str(entry)
     field.delete("1.0","end")
     field.insert("1.0",field_text)
 
